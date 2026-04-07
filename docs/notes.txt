@@ -1,0 +1,74 @@
+RAG stands for Retrieval Augmented Generation.
+It improves LLM responses by adding external data.
+It combines retrieval systems with language models.
+It allows AI to answer based on custom knowledge.
+It reduces hallucination in generated responses.
+It retrieves relevant chunks before answering.
+It uses embeddings to find semantic similarity.
+Embeddings convert text into numerical vectors.
+Similar meanings result in similar vector representations.
+Vector databases store embeddings efficiently.
+Chroma is a beginner-friendly vector database.
+FAISS is optimized for fast similarity search.
+Pinecone is a scalable cloud vector database.
+Chunking splits large text into smaller pieces.
+Chunk overlap helps maintain context between chunks.
+Small chunks improve retrieval precision.
+Large chunks preserve more context information.
+Retrievers fetch the most relevant chunks.
+Top-k retrieval returns the best matching chunks.
+LLMs generate answers using retrieved context.
+Prompt engineering improves response quality.
+Clear prompts reduce incorrect answers.
+RAG is used in document question answering systems.
+It is useful for analyzing private company data.
+It helps in building intelligent chatbots.
+It allows real-time knowledge updates.
+It is used in AI-powered search engines.
+It enhances accuracy without retraining models.
+It is scalable for large datasets.
+It works with PDFs, text files, and databases.
+It is important for modern AI applications.
+
+Language models generate responses based on patterns.
+They do not inherently know real-time information.
+RAG helps overcome this limitation.
+It injects external knowledge into the model.
+The retriever acts like a search engine.
+The generator acts like a reasoning engine.
+Both components work together in RAG.
+Better data leads to better answers.
+Poor data leads to incorrect responses.
+Clean and structured notes improve performance.
+
+Chunk size affects retrieval quality.
+Too small chunks lose meaning.
+Too large chunks reduce precision.
+Balanced chunking is important.
+Overlap ensures continuity between chunks.
+Embedding models capture semantic meaning.
+They do not rely only on keywords.
+This enables intelligent search capability.
+
+Vector similarity is calculated using distance metrics.
+Cosine similarity is commonly used.
+Higher similarity means closer meaning.
+Lower similarity means unrelated content.
+This helps in filtering relevant information.
+
+RAG pipelines include ingestion and retrieval stages.
+Ingestion processes and stores the data.
+Retrieval fetches relevant information at query time.
+Both steps are critical for performance.
+
+Applications of RAG include education systems.
+It can be used for student note assistants.
+It helps summarize and explain concepts.
+It can answer questions from textbooks.
+It can assist in research and documentation.
+
+RAG can be integrated with APIs.
+It can power backend systems using FastAPI.
+It can be connected to frontends like Flutter apps.
+It can be deployed as scalable services.
+It is widely used in modern AI products.
